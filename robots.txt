@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joseflai.github.io/sitemap.xml
