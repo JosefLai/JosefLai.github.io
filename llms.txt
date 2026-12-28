@@ -1,0 +1,56 @@
+# Josef Lai
+
+> Josef Lai is a Calgary accountant who builds QuickBooks automation, system connections and AI agents. 17 case studies, and founder of Optfinia Advisory.
+
+I’m a senior accountant in Calgary. When a finance process is slow, unclear or held together by memory, I redesign it, then build the tool, or the team of AI agents, that runs it.
+
+- Now: Finance lead at an auction business, and founder of Optfinia Advisory
+- Training: US CPA candidate, BSc in Accounting
+- Tools: QuickBooks, Excel, Airtable, Make, Python, AI agents
+- Contact: info@optfinia.com, https://www.linkedin.com/in/josefchlai/
+
+## Case studies
+- [AI agents for bank matching and accounting](https://joseflai.github.io/work/agent-team.html): How an accountant runs a team of AI agents that match auction payments to QuickBooks, log every line and leave the exceptions for a person to decide.
+- [Auction accounting in QuickBooks Online](https://joseflai.github.io/work/auction-ledger.html): Turning auction exports into balanced QuickBooks invoices and bills with Python, and moving an Alberta auction business from cash to accrual accounting.
+- [AI accounts payable with human approval](https://joseflai.github.io/work/ai-payables.html): An AI agent reads vendor bills, codes them and prepares the QuickBooks entry. Nothing is posted until a person approves it. How the controls work.
+- [Revenue recognition clean-up, 8,000 jobs](https://joseflai.github.io/work/revenue-recognition.html): Moving a Calgary design company from deposits booked as revenue to revenue by job completion: the rules, the 8,000 jobs, and the result.
+- [Accounts receivable collection process](https://joseflai.github.io/work/receivables.html): A weekly accounts receivable routine brought in more than $300,000 that was over 90 days late, within two weeks, for a Calgary insulation contractor.
+- [Sales commission automation, Jobber](https://joseflai.github.io/work/commissions.html): Sales commissions worked out from Jobber jobs, payments and final margins with Make and Google Sheets, so each rep’s payout can be explained.
+- [QuickBooks to Monday.com job costing](https://joseflai.github.io/work/job-cost-sync.html): Budget against actual for a Calgary custom home builder: QuickBooks costs sent to Monday.com with Make, so overruns show before the bill is posted.
+- [Chart of accounts design for labour cost](https://joseflai.github.io/work/labour-accounts.html): One set of QuickBooks accounts for employees and contractors, so a monthly report can show what each kind of labour costs an auction company.
+- [13-week cash flow forecast](https://joseflai.github.io/work/cash-forecast.html): A 13-week cash forecast for an auction business that also holds its clients’ money, with client money taken out before the forecast starts.
+- [Airtable for contractors: bids and inventory](https://joseflai.github.io/work/bid-database.html): How two years of bids in calendar notes became an Airtable suite for a Calgary insulation contractor: bids, inventory, employees and safety tickets.
+- [Vendor quote request automation](https://joseflai.github.io/work/quote-requests.html): Change one status in Monday.com and the right vendor gets the right drawings. Quote requests automated with Make for a Calgary custom home builder.
+- [Alberta overtime calculation, automated](https://joseflai.github.io/work/payroll-hours.html): Alberta’s 8-hour day and 44-hour week overtime rules applied shift by shift to a QuickBooks Time export with Python, for payroll and job costing.
+- [Multi-entity accounting in Airtable](https://joseflai.github.io/work/entity-portal.html): One Airtable portal for the tasks, bills, rent, reporting and tax deadlines of more than ten real estate and hospitality companies.
+- [QuickBooks to Jobber expense sync](https://joseflai.github.io/work/jobber-sync.html): Vendor bills and card purchases sent from QuickBooks Online to the right Jobber job with Make, receipt attached and no second entry.
+- [Auction data migration to PostgreSQL](https://joseflai.github.io/work/auction-archive.html): Six years of auction history, 2.4M+ bids and about 80,000 lots, reconciled into one PostgreSQL database and audited by a second AI.
+- [Invoice filing with Google Apps Script](https://joseflai.github.io/work/invoice-inbox.html): An accountant’s first script: saving emailed invoices with Google Apps Script, and why a freelancer beat automation for renaming them.
+- [Household budget dashboard, Google Sheets](https://joseflai.github.io/work/personal-finance.html): A household money dashboard in Google Sheets that shows what is free to spend after every bill, card and savings goal.
+
+## Common questions
+### Are you an accountant or a developer?
+An accountant first. I do the accounting work, and I build the tools it needs in Make, Airtable, Google Sheets and Python. AI writes much of the code under my direction. I set the logic and test it against real records.
+
+### Are you a CPA?
+Not yet. I’m a US CPA candidate with the Washington State Board of Accountancy. I have two BSc degrees, in Accounting and in Business Management, and have worked in accounting since 2022.
+
+### Can you connect QuickBooks to Jobber, Monday.com or another system?
+Yes, I’ve done both. One system sends approved costs from QuickBooks Online to the right job in Jobber, with the receipt. Another sent actual costs to Monday.com to compare with the budget. If a system has an API, it can usually be connected.
+
+### Is it safe to let AI work on the books?
+It can be, with limits. My agents read documents, code bills and match payments by written rules. Bills need my approval before they are posted, and anything that doesn’t match comes to a person.
+
+### What have you led in finance beyond automation?
+Moving an auction business from cash to accrual accounting, restating more than 8,000 jobs to completion-based revenue, and collecting more than $300,000 that was over 90 days late. I’ve also been the first internal accountant at a contractor.
+
+### Which businesses do you work with?
+Small and mid-size ones, often where I’m the first or only finance person. I’ve worked in auctions, construction, home services, design, real estate and hospitality. My own practice, Optfinia Advisory, is in Calgary.
+
+## Optfinia Advisory
+I also run Optfinia Advisory, a small Calgary practice for small and mid-size businesses, in the evenings beside my accounting job. Three companies work with me today. This is the kind of work I take on.
+- Bookkeeping and month-end: Clean-up, reconciliations and monthly reports.
+- System connections: APIs that link the software you already use, such as QuickBooks, Jobber and Monday.com, so information stops sitting in silos.
+- Automation and AI: Routine work automated, with a person approving what matters.
+- Fractional controller: Budgets, job costs and a monthly review of the numbers. In this example, I was first the client’s full-time manager.
+- Website: https://optfinia.com
