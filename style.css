@@ -171,3 +171,4 @@ p+ul.turns{margin-top:14px}
 @media print{.pick{display:none}.bar{position:static}}
 .note dd span{white-space:normal}
 :lang(de) :is(h1,h2,h3){hyphens:auto;overflow-wrap:break-word}
+[dir=rtl] .fig b{text-align:right;letter-spacing:0}:lang(hi) .fig b,:lang(pa) .fig b{letter-spacing:0}
