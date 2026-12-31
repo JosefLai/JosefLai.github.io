@@ -66,7 +66,7 @@ Both. I’m based in Calgary, so I can come to your office here. I also work rem
 - [हिन्दी](https://joseflai.github.io/hi/) (one page; case studies in English)
 - [ਪੰਜਾਬੀ](https://joseflai.github.io/pa/) (one page; case studies in English)
 - [Tagalog](https://joseflai.github.io/tl/)
-- [Tiếng Việt](https://joseflai.github.io/vi/) (one page; case studies in English)
+- [Tiếng Việt](https://joseflai.github.io/vi/)
 - [العربية](https://joseflai.github.io/ar/) (one page; case studies in English)
 
 ## Optfinia Advisory
