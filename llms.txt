@@ -1,12 +1,13 @@
 # Josef Lai
 
-> Josef Lai is a Calgary accountant who builds QuickBooks automation, system connections and AI agents. 17 case studies, and founder of Optfinia Advisory.
+> Josef Lai is a Calgary accountant who builds QuickBooks automation, system connections and AI agents, on site or remotely. Founder of Optfinia Advisory.
 
 I’m a senior accountant in Calgary. When a finance process is slow, unclear or held together by memory, I redesign it, then build the tool, or the team of AI agents, that runs it.
 
 - Now: Finance lead at an auction business, and founder of Optfinia Advisory
 - Training: US CPA candidate, BSc in Accounting
 - Tools: QuickBooks, Excel, Airtable, Make, Python, AI agents
+- Where: Calgary, and remotely with companies anywhere
 - Contact: info@optfinia.com, https://www.linkedin.com/in/josefchlai/
 
 ## Case studies
@@ -51,10 +52,26 @@ Small and mid-size ones, often where I’m the first or only finance person. I�
 Yes. I take on small and mid-size businesses through Optfinia Advisory, in the evenings beside my accounting job. Email info@optfinia.com and tell me what is slowing you down.
 
 ### Do you work remotely or in person?
-Both. I’m based in Calgary. I can work with you remotely or come to your office.
+Both. I’m based in Calgary, so I can come to your office here. I also work remotely, so your company can be anywhere. Tax filings and statutory rules outside Canada should stay with an accountant in your country.
+
+## Other languages
+One-page versions; the case studies are in English.
+- [繁體中文](https://joseflai.github.io/zh-hant/)
+- [简体中文](https://joseflai.github.io/zh-hans/)
+- [Français](https://joseflai.github.io/fr/)
+- [Español](https://joseflai.github.io/es/)
+- [Português](https://joseflai.github.io/pt/)
+- [Deutsch](https://joseflai.github.io/de/)
+- [日本語](https://joseflai.github.io/ja/)
+- [한국어](https://joseflai.github.io/ko/)
+- [हिन्दी](https://joseflai.github.io/hi/)
+- [ਪੰਜਾਬੀ](https://joseflai.github.io/pa/)
+- [Tagalog](https://joseflai.github.io/tl/)
+- [Tiếng Việt](https://joseflai.github.io/vi/)
+- [العربية](https://joseflai.github.io/ar/)
 
 ## Optfinia Advisory
-I also run Optfinia Advisory, a small Calgary practice for small and mid-size businesses, in the evenings beside my accounting job. Three companies work with me today. This is the kind of work I take on.
+I also run Optfinia Advisory, a small Calgary practice for small and mid-size businesses, in the evenings beside my accounting job. I come to your office in Calgary, or work remotely if your company is anywhere else. Three companies work with me today. This is the kind of work I take on.
 - Bookkeeping and month-end: Clean-up, reconciliations and monthly reports.
 - System connections: APIs that link the software you already use, such as QuickBooks, Jobber and Monday.com, so information stops sitting in silos.
 - Automation and AI: Routine work automated, with a person approving what matters.

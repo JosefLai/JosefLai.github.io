@@ -12,15 +12,29 @@ h3{font-size:23px;font-weight:600}
 p{margin:0;max-width:66ch;text-wrap:pretty}a{color:inherit;text-underline-offset:.2em}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .in{max-width:1240px;margin:auto;padding-inline:max(20px,4vw)}
-.skip{position:absolute;left:-999px}.skip:focus{left:50%;translate:-50% 0;top:8px;background:#fff;color:#1b2330;padding:10px;z-index:9}
+.skip{position:absolute;top:-99px;left:50%;translate:-50% 0}.skip:focus{top:8px;background:#fff;color:#1b2330;padding:10px;z-index:9}
 .band{padding-block:clamp(56px,8vw,104px)}
 
 .bar{position:sticky;top:0;z-index:5;background:var(--sky);box-shadow:0 1px 0 var(--line)}
 .bar nav{display:flex;align-items:center;gap:0 28px;height:60px}
-.bar a{text-decoration:none;display:flex;align-items:center;height:60px;box-shadow:inset 0 0 0 var(--ink)}
-.bar .name{font-size:24px;font-weight:700;margin-right:auto;padding-top:4px;white-space:nowrap}
+.bar a{white-space:nowrap;text-decoration:none;display:flex;align-items:center;height:60px;box-shadow:inset 0 0 0 var(--ink)}
+.bar .name{font-size:24px;font-weight:700;margin-inline-end:auto;padding-top:4px;white-space:nowrap}
 .bar a:not(.name):hover,.bar a[aria-current]{box-shadow:inset 0 -4px 0 var(--red)}
 
+.langs{position:relative}.langs summary{list-style:none;cursor:pointer;display:grid;place-items:center;width:44px;height:60px;margin-inline-end:-11px}.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:-11px;top:60px;margin:0;padding:8px 0;list-style:none;background:var(--bg);border:2px solid var(--ink);min-width:200px;max-height:calc(100vh - 80px);overflow:auto}
+.langs li a{height:auto;min-height:40px;padding:6px 18px;font-size:16px}.langs li a:not(.name):hover,.langs li a[aria-current]{box-shadow:inset 4px 0 0 var(--red)}.langs li a[aria-current]{font-weight:600}
+:lang(zh-Hant){--cjk:"PingFang HK","PingFang TC","Microsoft JhengHei","Noto Sans HK","Noto Sans TC","Noto Sans CJK HK"}:lang(zh-Hans){--cjk:"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC"}:lang(ja){--cjk:"Hiragino Sans","Yu Gothic","Noto Sans JP","Noto Sans CJK JP"}:lang(ko){--cjk:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR"}
+:lang(zh-Hant),:lang(zh-Hans),:lang(ja),:lang(ko){font-family:"Instrument Sans",var(--cjk),sans-serif}
+html:is(:lang(zh-Hant),:lang(zh-Hans),:lang(ja),:lang(ko),:lang(hi),:lang(pa),:lang(vi),:lang(ar)) :is(h1,h2,h3){font-family:inherit;line-height:1.3;letter-spacing:0;font-weight:700}
+html:is(:lang(zh-Hant),:lang(zh-Hans),:lang(ja)) :is(h1,h2,h3,p){word-break:auto-phrase}:lang(ko){word-break:keep-all}
+:lang(vi){font-family:system-ui,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+html:not(:lang(en)) h1{font-size:clamp(32px,3.7vw,46px)}html:not(:lang(en)) .card .fig b{font-size:clamp(38px,4.6vw,60px)}html:not(:lang(en)) .glance div{grid-template-columns:96px minmax(0,1fr)}
+
+@media(max-width:374px){html:not(:lang(en)) .room b{font-size:14px;hyphens:auto}}
+@media(max-width:600px){.bar .wide{display:none}}
+.bar .name{font-family:"Josefin Sans","Century Gothic",sans-serif}
+html:is(:lang(zh-Hant),:lang(zh-Hans)) h1{word-break:keep-all}
 .hero{background:var(--sky);overflow:clip}
 .hero .in.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(28px,4vw,64px);align-items:end}
 .say{padding-block:28px 36px;align-self:center;display:grid;gap:22px}
