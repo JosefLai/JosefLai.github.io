@@ -170,3 +170,4 @@ p+ul.turns{margin-top:14px}
 @media(prefers-reduced-motion:no-preference){.room .me{transition:opacity .15s}}
 @media print{.pick{display:none}.bar{position:static}}
 .note dd span{white-space:normal}
+:lang(de) :is(h1,h2,h3){hyphens:auto;overflow-wrap:break-word}
