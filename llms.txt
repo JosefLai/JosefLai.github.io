@@ -57,7 +57,7 @@ Both. I’m based in Calgary, so I can come to your office here. I also work rem
 ## Other languages
 - [繁體中文](https://joseflai.github.io/zh-hant/)
 - [简体中文](https://joseflai.github.io/zh-hans/)
-- [Français](https://joseflai.github.io/fr/) (one page; case studies in English)
+- [Français](https://joseflai.github.io/fr/)
 - [Español](https://joseflai.github.io/es/) (one page; case studies in English)
 - [Português](https://joseflai.github.io/pt/) (one page; case studies in English)
 - [Deutsch](https://joseflai.github.io/de/) (one page; case studies in English)

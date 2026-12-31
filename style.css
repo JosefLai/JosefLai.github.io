@@ -169,3 +169,4 @@ p+ul.turns{margin-top:14px}
 @media(max-width:350px){.bar .wide{display:none}.bar .name{font-size:18px}}
 @media(prefers-reduced-motion:no-preference){.room .me{transition:opacity .15s}}
 @media print{.pick{display:none}.bar{position:static}}
+.note dd span{white-space:normal}
