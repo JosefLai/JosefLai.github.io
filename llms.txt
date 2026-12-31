@@ -55,20 +55,19 @@ Yes. I take on small and mid-size businesses through Optfinia Advisory, in the e
 Both. I’m based in Calgary, so I can come to your office here. I also work remotely, so your company can be anywhere. Tax filings and statutory rules outside Canada should stay with an accountant in your country.
 
 ## Other languages
-One-page versions; the case studies are in English.
 - [繁體中文](https://joseflai.github.io/zh-hant/)
-- [简体中文](https://joseflai.github.io/zh-hans/)
-- [Français](https://joseflai.github.io/fr/)
-- [Español](https://joseflai.github.io/es/)
-- [Português](https://joseflai.github.io/pt/)
-- [Deutsch](https://joseflai.github.io/de/)
-- [日本語](https://joseflai.github.io/ja/)
-- [한국어](https://joseflai.github.io/ko/)
-- [हिन्दी](https://joseflai.github.io/hi/)
-- [ਪੰਜਾਬੀ](https://joseflai.github.io/pa/)
-- [Tagalog](https://joseflai.github.io/tl/)
-- [Tiếng Việt](https://joseflai.github.io/vi/)
-- [العربية](https://joseflai.github.io/ar/)
+- [简体中文](https://joseflai.github.io/zh-hans/) (one page; case studies in English)
+- [Français](https://joseflai.github.io/fr/) (one page; case studies in English)
+- [Español](https://joseflai.github.io/es/) (one page; case studies in English)
+- [Português](https://joseflai.github.io/pt/) (one page; case studies in English)
+- [Deutsch](https://joseflai.github.io/de/) (one page; case studies in English)
+- [日本語](https://joseflai.github.io/ja/) (one page; case studies in English)
+- [한국어](https://joseflai.github.io/ko/) (one page; case studies in English)
+- [हिन्दी](https://joseflai.github.io/hi/) (one page; case studies in English)
+- [ਪੰਜਾਬੀ](https://joseflai.github.io/pa/) (one page; case studies in English)
+- [Tagalog](https://joseflai.github.io/tl/) (one page; case studies in English)
+- [Tiếng Việt](https://joseflai.github.io/vi/) (one page; case studies in English)
+- [العربية](https://joseflai.github.io/ar/) (one page; case studies in English)
 
 ## Optfinia Advisory
 I also run Optfinia Advisory, a small Calgary practice for small and mid-size businesses, in the evenings beside my accounting job. I come to your office in Calgary, or work remotely if your company is anywhere else. Three companies work with me today. This is the kind of work I take on.
